@@ -1,0 +1,29 @@
+{
+  "name": "stellarid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Identity & Reputation Protocol for the Stellar Ecosystem",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "test": "cd contracts && cargo test"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "identity",
+    "reputation",
+    "credit-score",
+    "soulbound-token",
+    "decentralized-identity",
+    "web3"
+  ],
+  "author": "StellarID Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

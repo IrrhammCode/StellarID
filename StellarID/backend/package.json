@@ -1,0 +1,20 @@
+{
+  "name": "stellarid-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "StellarID Backend API Server",
+  "scripts": {
+    "dev": "node --watch src/index.mjs",
+    "start": "node src/index.mjs",
+    "seed": "node src/db/seed.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.1.0",
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  }
+}
